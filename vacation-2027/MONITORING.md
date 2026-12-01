@@ -617,6 +617,26 @@ User wants continuous monitoring. Suggested:
 
 ---
 
+### Fare-watch reading 2026-12-01 (~2.5 mo out) — ⚪ NO DEAL
+
+⚠️ **WATCH WINDOW ENDED 2026-10-31** — this is a post-cutoff run (31 days past stop date). **The human should disable this routine immediately.** The 90-day booking window for Feb 13, 2027 opened Oct 15 — book flights NOW on jetblue.com, delta.com.
+
+| Date | Route | Carrier | $/pp RT signal | Source | Notes |
+|---|---|---|---|---|---|
+| 2026-12-01 | JFK→SXM nonstop | B6/DL/AA | ~$132–$147 all-dates floor (route pages); **$1,057 RT Feb 15–20, 2027 confirmed anchor** (AA.com, prior run) | Expedia/Kayak/Travelocity route pages; prior-week AA.com reading | No new Feb 13–20 Pres Day specific fare surfaced this week. Prior anchor of $1,057 (AA, Nov 24) remains the only confirmed Pres Day-week data point. Kayak typical range $312–$538 for general dates. No deal ≤$450 found. |
+| 2026-12-01 | JFK→BGI nonstop | B6 only | JetBlue from $179 OW (off-peak, general); no Feb 2027 specific fare | JetBlue route pages; Kayak route page $118 all-dates floor | AA nonstop confirmed still removed since Sep 7, 2026. JetBlue is the only JFK nonstop to BGI. No confirmed Feb 2027 Pres Day fare. Est. $600–$750 Pres Day (unchanged). |
+| 2026-12-01 | JFK→RTB 1-stop | DL via ATL / AA via MIA | ~$226–$324 (Kayak/Expedia general/undated); Kayak avg $815 | Expedia route pages; Kayak route page; Momondo | No nonstop. No Feb 2027 specific fares surfaced. Delta and AA dominate the route. DL1808 (ATL→RTB Saturdays only) still ideal for Feb 13 & Feb 20 dates. Pres Day est. $580–$950 (unchanged). |
+
+**Deal-source scan (2026-12-01):**
+- **Going.com**: No active deal found for JFK→SXM/BGI/RTB this week.
+- **JetBlue**: $290 RT NYC↔SXM Slickdeals deal still surfacing but was Sep–Nov 2026 travel only — expired. No new flash sale covering Feb 2027 Caribbean routes from JFK found.
+- **Thrifty Traveler**: No new active bookable deal for SXM/BGI/RTB from NYC this week. Prior "cheap flights to escape winter" and "Caribbean" articles still showing.
+- **The Points Guy**: TPG Caribbean beach fares page active; no specific SXM/BGI/RTB deal from JFK this week.
+- **Secret Flying**: NYC→Caribbean $280 RT nonstop (undated) still appearing; check for SXM specifically.
+- **⚠️ CRITICAL — BOOK NOW**: Only 73 days to Feb 13, 2027 departure. Last confirmed Pres Day fare: **$1,057 RT AA for Feb 15–20**. The booking window is fully open. Book on jetblue.com (SXM/BGI), delta.com (SXM/RTB via ATL) for Feb 13–20 immediately. Waiting longer risks higher fares and reduced seat availability.
+
+---
+
 ## Notes / open questions
 - Multi-leg verdict so far: SKIP for all dests (nonstops are cheap, hotels eat any savings). Exception: Bocas requires PTY overnight (operational).
 - Date flex: Thu Feb 11 outbound / Sun Feb 21 return likely cheaper than Sat-Sat — shoulders avoid peak rotation.
