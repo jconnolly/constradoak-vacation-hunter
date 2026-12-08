@@ -637,6 +637,26 @@ User wants continuous monitoring. Suggested:
 
 ---
 
+### Fare-watch reading 2026-12-08 (~2 mo out) — ⚪ NO DEAL
+
+⚠️ **WATCH WINDOW ENDED 2026-10-31** — this is a post-cutoff run (38 days past stop date). **The human should disable this routine immediately.** Only ~67 days to Feb 13, 2027 departure — book flights NOW on jetblue.com, delta.com.
+
+| Date | Route | Carrier | $/pp RT signal | Source | Notes |
+|---|---|---|---|---|---|
+| 2026-12-08 | JFK→SXM nonstop | AA/B6/DL | **$1,057 RT for Feb 15–20, 2027** (AA Pres Day-specific anchor, unchanged from 11-24); off-peak route-page floor $132–$147; Copa $891 RT for Feb 13–21 (via PTY, not nonstop) | AA.com route page; Expedia/Orbitz route pages; Copa route page | No new nonstop Pres Day-week fare below $1,057 found. Copa's $891 is multi-leg via Panama — not relevant for nonstop preference. Route-page floors reflect off-peak/all-dates, not Feb 13–20. Pres Day est. $700–$1,057+. No deal ≤$450. |
+| 2026-12-08 | JFK→BGI nonstop | B6 only | JetBlue from $179 OW (off-peak/general; ~$358 implied RT); no Feb 2027 specific fare surfaced | JetBlue route pages; Airfarewatchdog | AA nonstop confirmed removed since Sep 7, 2026 — JetBlue is the only JFK nonstop to BGI. Airfarewatchdog historical nonstop deals as low as $233–$273 RT (past travel windows). No Feb 2027 Pres Day-specific fare. Est. $600–$750 Pres Day (unchanged). |
+| 2026-12-08 | JFK→RTB 1-stop | DL via ATL / AA via MIA | $131–$226 route-page floor (all-dates, off-peak); realistic RT est. $580–$950 Pres Day | Expedia/Travelocity/Kayak route pages; Momondo $501 (unclear origin city) | No nonstop. No Feb 2027 specific fares surfaced. DL1808 (ATL→RTB Saturdays only) still ideal for Feb 13 & Feb 20 dates. Pres Day est. unchanged. |
+
+**Deal-source scan (2026-12-08):**
+- **JetBlue**: "Big Winter Sale" (ended Nov 11, 2026) covered Dec 1–Feb 10, 2027 travel — ended **before Feb 13 Pres Day week**. No current sale covering Feb 13–20, 2027 found.
+- **Going.com**: No active deal found for JFK→SXM/BGI/RTB; general Caribbean guide active with no specific Feb 2027 alert.
+- **Thrifty Traveler**: "Cheap flights to escape winter" article active; mentions Grand Cayman in the $300s RT for winter 2027 but no specific SXM/BGI/RTB alert from JFK this week.
+- **Inside Flyer**: Headline "Caribbean winter flights see fares below $399" — no SXM/BGI/RTB-specific fares confirmed from JFK.
+- **The Points Guy**: No new Caribbean deal post for target routes from JFK this week.
+- **⚠️ CRITICAL — BOOK NOW**: 67 days to Feb 13 departure. Last confirmed Pres Day anchor: **$1,057 RT AA for Feb 15–20**. The booking window has been open since Oct 15. Book on jetblue.com (SXM/BGI), delta.com (SXM/RTB via ATL) for Feb 13–20 immediately. Waiting longer risks higher fares and reduced seat availability. **Disable this routine.**
+
+---
+
 ## Notes / open questions
 - Multi-leg verdict so far: SKIP for all dests (nonstops are cheap, hotels eat any savings). Exception: Bocas requires PTY overnight (operational).
 - Date flex: Thu Feb 11 outbound / Sun Feb 21 return likely cheaper than Sat-Sat — shoulders avoid peak rotation.
