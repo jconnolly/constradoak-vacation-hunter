@@ -657,6 +657,25 @@ User wants continuous monitoring. Suggested:
 
 ---
 
+### Fare-watch reading 2026-12-15 (~2 mo out) — ⚪ NO DEAL
+
+⚠️ **WATCH WINDOW ENDED 2026-10-31** — this is a post-cutoff run (45 days past stop date). **The human should disable this routine immediately.** Only ~60 days to Feb 13, 2027 departure — book flights NOW on jetblue.com, delta.com.
+
+| Date | Route | Carrier | $/pp RT signal | Source | Notes |
+|---|---|---|---|---|---|
+| 2026-12-15 | JFK→SXM nonstop | AA/B6/DL | **$1,057 RT for Feb 15–20, 2027** (AA anchor, unchanged); Copa $891 RT Feb 13–21 (via PTY — multi-leg, not nonstop); route-page floors $132–$147 (all-dates, off-peak) | AA.com route page (prior week anchor still consistent); Copa route page (Feb 13–21, viewed ~10h ago); Expedia/JetBlue route pages | No confirmed nonstop deal ≤$450 for Feb 13–20. Copa's $891 is multi-leg via PTY — not relevant for nonstop preference. Pres Day est. $700–$1,057+ (high anchor unchanged). No deal. |
+| 2026-12-15 | JFK→BGI nonstop | B6 only | No Feb 2027 Pres Day-specific fare surfaced; Kayak Feb avg $536 (general); AA.com BOS→BGI Feb 13–20 $632 (not JFK) | Kayak route page; AA.com route page (BOS fare, not JFK) | AA nonstop confirmed still removed since Sep 7, 2026 — JetBlue is the only nonstop from JFK to BGI. No confirmed Feb 2027 JFK fare. Est. $600–$750 Pres Day (unchanged). |
+| 2026-12-15 | JFK→RTB 1-stop | DL via ATL / AA via MIA | $407–$510 RT (undated/general, within past 7 days); Kayak Feb historical avg ~$186 (all-time, not 2027) | Expedia ($407 RT, within past 7 days); Orbitz ($420 RT); Travelocity ($510 RT, within past 7 days); Kayak route page | No nonstop. No Feb 2027 specific fares surfaced. DL1808 (ATL→RTB Saturdays only) still ideal for Feb 13 & Feb 20 dates. Pres Day est. $580–$950 (unchanged). |
+
+**Deal-source scan (2026-12-15):**
+- **JetBlue**: Cyber Week Sale 2026 appears active (SecretNYC 2026-12-xx) — worth checking jetblue.com to see if Feb 13–20 dates qualify. Slickdeals posted JFK→AUA (Aruba) $351 RT nonstop on JetBlue, Nov–Feb 2027 — Caribbean deals active, but SXM/BGI not at deal level. No confirmed flash sale for SXM/BGI Feb 13–20 at ≤$450.
+- **Going.com**: No active deal found for JFK→SXM/BGI/RTB this week.
+- **Thrifty Traveler**: No new active bookable deal for SXM/BGI/RTB from NYC this week.
+- **The Points Guy**: No new Caribbean deal post for target routes from JFK this week.
+- **⚠️ CRITICAL — BOOK NOW**: Only ~60 days to Feb 13, 2027 departure. Last confirmed Pres Day anchor: **$1,057 RT AA for Feb 15–20**. Book on jetblue.com (SXM/BGI), delta.com (SXM/RTB via ATL) for Feb 13–20 immediately. JetBlue Cyber Week Sale may offer relief — check jetblue.com now. **Disable this routine.**
+
+---
+
 ## Notes / open questions
 - Multi-leg verdict so far: SKIP for all dests (nonstops are cheap, hotels eat any savings). Exception: Bocas requires PTY overnight (operational).
 - Date flex: Thu Feb 11 outbound / Sun Feb 21 return likely cheaper than Sat-Sat — shoulders avoid peak rotation.
