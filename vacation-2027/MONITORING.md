@@ -676,6 +676,20 @@ User wants continuous monitoring. Suggested:
 
 ---
 
+### Fare-watch reading 2026-12-22 (~7.5 wk out) — ⚪ NO DEAL
+
+⚠️ **WATCH WINDOW ENDED 2026-10-31** — post-cutoff run (~52 days past stop date). **The human should disable this routine.** Book flights now.
+
+| Date | Route | $/pp RT signal | Source | Notes |
+|---|---|---|---|---|
+| 2026-12-22 | JFK→SXM | AA $1,057 RT Feb 15–20, 2027 (unchanged); Copa $891 RT Feb 13/14–21 (via PTY) | aa.com/en-us/flights-from-new-york-to-saint-martin; copaair.com/en-us/flights-from-new-york-to-sint-maarten | No Feb fare near $450. JetBlue route pages only show undated one-way floors ($132–$147). |
+| 2026-12-22 | JFK→BGI | No Feb 2027 fare found; Kayak Feb avg ~$501 (historical); CaribJournal Jul 2026 survey ~$610 RT | kayak.com/flight-routes/New-York-John-F-Kennedy-Intl-JFK/Barbados-BB0; caribjournal.com | Est. $600–$750 for Pres Day (unchanged). |
+| 2026-12-22 | JFK→RTB (1-stop) | $407–$534 RT undated/general (Cheapflights $534 AA, updated Aug 6 2026; Expedia $407) | cheapflights.com/flights-to-roatan/new-york/; expedia.com/lp/flights/jfk/rtb/new-york-to-roatan | No Feb 2027-specific fare. Est. $580–$950 for Pres Day. |
+
+**Deal-source scan:** No active Going/Thrifty Traveler/TPG/JetBlue flash sale found for SXM/BGI/RTB from NYC. Thrifty Traveler winter roundup mentions SXM in $200s–$300s but for Jan/Feb non-holiday dates. No qualifying deal.
+
+---
+
 ## Notes / open questions
 - Multi-leg verdict so far: SKIP for all dests (nonstops are cheap, hotels eat any savings). Exception: Bocas requires PTY overnight (operational).
 - Date flex: Thu Feb 11 outbound / Sun Feb 21 return likely cheaper than Sat-Sat — shoulders avoid peak rotation.
